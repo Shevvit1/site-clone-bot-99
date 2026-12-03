@@ -28,9 +28,9 @@ export const ROUTES: RouteMeta[] = [
   },
   {
     path: "/carpet-stairs-cleaning-mullingar",
-    title: "Carpet & Stairs Cleaning Mullingar | Clean Sofa",
+    title: "Carpet Cleaning Mullingar | Stairs & Landing | Clean Sofa",
     description:
-      "Deep carpet cleaning for rooms, stairs and landings in Mullingar and Westmeath. Hot water extraction at your home. Rooms from €50, hall, stairs & landing from €80. Free quote.",
+      "Deep carpet cleaning for rooms, hall, stairs and landing in Mullingar and Westmeath. Hot water extraction at your home. Rooms and hall from €50, stairs & landing from €80. Free quote.",
   },
   {
     path: "/end-of-tenancy-carpet-cleaning-mullingar",

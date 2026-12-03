@@ -16,6 +16,7 @@ export type ServiceContent = {
   pricingTitle: string;
   pricing: { label: string; price: string }[];
   pricingNotes: string[];
+  highlight?: { title: string; price: string; text: string };
   includesTitle: string;
   includes: string[];
   gallery?: { src: string; alt: string }[];
@@ -138,8 +139,8 @@ export const SERVICES: ServiceContent[] = [
   },
   {
     path: "/carpet-stairs-cleaning-mullingar",
-    h1: "Carpet & Stairs Cleaning in Mullingar",
-    lead: "Deep carpet cleaning for rooms, halls, stairs and landings — done at your home.",
+    h1: "Carpet Cleaning in Mullingar",
+    lead: "Rooms, hall, stairs & landing — deep cleaned at your home.",
     intro: [
       "Hallways, stairs and landings take the most traffic in any house, and the dirt goes deep into the pile. We deep clean carpets in bedrooms, living rooms, halls, stairs and landings in Mullingar and across Westmeath.",
       "We use hot water extraction with a professional Santoemma machine and Chemspec carpet products. Traffic lanes, spills and stains are treated first, then the carpet is rinsed and the dirty water is extracted.",
@@ -147,20 +148,27 @@ export const SERVICES: ServiceContent[] = [
     ],
     image: stairsImage,
     imageAlt: "Stairs and landing carpet cleaning in Mullingar",
+    highlight: {
+      title: "Stairs & Landing",
+      price: "from €80",
+      text: "Every step of the stairs and the landing at the top, deep cleaned. The price depends on the number of steps and the size of the landing. The hall downstairs is priced separately, like a room — from €50.",
+    },
     pricingTitle: "Carpet cleaning prices",
     pricing: [
       { label: "Carpet cleaning, per room", price: "from €50" },
-      { label: "Hall, stairs and landing", price: "from €80" },
+      { label: "Hall", price: "from €50" },
+      { label: "Stairs & landing", price: "from €80" },
       { label: "Area rug — small / medium / large", price: "€45 / €60 / €80" },
     ],
     pricingNotes: [
-      "Price depends on room size, number of steps and layout.",
+      "Price depends on room size, number of steps and size of the landing.",
       "Discounts for multiple rooms and multiple staircases.",
     ],
     includesTitle: "What we clean",
     includes: [
       "Bedroom and living room carpets",
-      "Hall, stairs and landing carpets",
+      "Hall carpets",
+      "Stairs and landing carpets",
       "Traffic lanes and dark walkways",
       "Spills, food and drink stains",
       "Pet stains and odours",
@@ -173,7 +181,7 @@ export const SERVICES: ServiceContent[] = [
     faqs: [
       {
         q: "How much does carpet cleaning cost in Mullingar?",
-        a: "Carpet cleaning starts from €50 per room. A hall, stairs and landing starts from €80. We give discounts for multiple rooms.",
+        a: "Carpet cleaning starts from €50 per room, and the hall is priced the same way — from €50. Stairs and landing start from €80. We give discounts for multiple rooms.",
       },
       {
         q: "Do I need to move the furniture?",
@@ -207,7 +215,8 @@ export const SERVICES: ServiceContent[] = [
     pricingTitle: "End of tenancy cleaning prices",
     pricing: [
       { label: "Carpet cleaning, per room", price: "from €50" },
-      { label: "Hall, stairs and landing", price: "from €80" },
+      { label: "Hall", price: "from €50" },
+      { label: "Stairs & landing", price: "from €80" },
       { label: "3-seater sofa", price: "€80" },
       { label: "Double mattress", price: "€90" },
     ],
@@ -218,7 +227,8 @@ export const SERVICES: ServiceContent[] = [
     includesTitle: "What we clean before move-out or move-in",
     includes: [
       "Carpets in every room",
-      "Hall, stairs and landing",
+      "Hall",
+      "Stairs and landing",
       "Sofas and armchairs in furnished lets",
       "Mattresses",
       "Pet stains and odours",

@@ -32,9 +32,9 @@ const services = [
     title: "Stairs cleaning",
     image: stairsImage,
     altText: "Professional carpet cleaning for stairs and hallways Mullingar",
-    startingPriceLine1: "Hall, stairs and landing carpet",
+    startingPriceLine1: "Stairs and landing carpet",
     startingPriceLine2: "starting at €80",
-    description: "Price varies by number of steps and layout. Discounts available for multiple staircases.",
+    description: "Price varies by number of steps and size of the landing. The hall is priced separately, like a room — from €50. Discounts available for multiple staircases.",
   },
   {
     title: "Mattress Cleaning (one side)",

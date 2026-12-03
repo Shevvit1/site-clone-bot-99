@@ -74,6 +74,20 @@ export const ServicePage = ({ service }: { service: ServiceContent }) => {
           </div>
         </section>
 
+        {service.highlight && (
+          <section className="pb-6 md:pb-10">
+            <div className="container mx-auto px-4 max-w-3xl">
+              <div className="rounded-2xl border-2 border-primary bg-primary/5 p-6 md:p-8 text-center space-y-3">
+                <h2 className="text-2xl md:text-3xl font-bold">
+                  {service.highlight.title}{" "}
+                  <span className="text-primary whitespace-nowrap">— {service.highlight.price}</span>
+                </h2>
+                <p className="text-muted-foreground text-lg leading-relaxed">{service.highlight.text}</p>
+              </div>
+            </div>
+          </section>
+        )}
+
         <section className="py-6 md:py-10 bg-secondary/20">
           <div className="container mx-auto px-4 grid md:grid-cols-2 gap-6 max-w-5xl">
             <Card className="p-6 space-y-4">
