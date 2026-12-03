@@ -17,6 +17,7 @@ const services = [
       { label: "5-seater sofa:", price: "€120" },
       { label: "Armchair:", price: "€40" },
       { label: "Dining chairs:", price: "€12" },
+      { label: "Sofa + armchair:", price: "from €110" },
     ],
     note: "Additional €10 per cushion",
   },

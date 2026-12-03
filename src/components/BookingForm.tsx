@@ -66,7 +66,7 @@ export const BookingForm = () => {
               <SelectValue placeholder="Select a service" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="special">🔥 November Special (€89)</SelectItem>
+              <SelectItem value="sofa-armchair">Sofa + armchair (from €110)</SelectItem>
               <SelectItem value="carpet">Carpet Cleaning</SelectItem>
               <SelectItem value="upholstery">Upholstery Cleaning</SelectItem>
               <SelectItem value="rug">Rug Cleaning</SelectItem>

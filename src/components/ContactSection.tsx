@@ -25,7 +25,7 @@ export const ContactSection = () => {
                   <a href="tel:+353894791217" className="text-muted-foreground hover:text-primary transition-colors">
                     +353 89 479 1217
                   </a>
-                  <p className="text-sm text-muted-foreground">Mon-Sat: 8am - 6pm</p>
+                  <p className="text-sm text-muted-foreground">Every day: 7:00 – 22:30</p>
                 </div>
               </div>
 
@@ -48,7 +48,7 @@ export const ContactSection = () => {
                 <div>
                   <h3 className="font-semibold mb-1">Service Area</h3>
                   <p className="text-muted-foreground">Mullingar & surrounding areas</p>
-                  <p className="text-sm text-muted-foreground">Free quotes available nationwide</p>
+                  <p className="text-sm text-muted-foreground">Free quotes for Mullingar, Westmeath, Tullamore & Longford</p>
                 </div>
               </div>
             </div>
