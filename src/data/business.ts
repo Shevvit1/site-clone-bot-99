@@ -53,4 +53,5 @@ export const SERVICE_LINKS = [
   { path: "/carpet-stairs-cleaning-mullingar", label: "Carpet & Stairs Cleaning" },
   { path: "/end-of-tenancy-carpet-cleaning-mullingar", label: "End of Tenancy Carpet Cleaning" },
   { path: "/mattress-cleaning-mullingar", label: "Mattress Cleaning" },
+  { path: "/window-cleaning-mullingar", label: "Window Cleaning" },
 ];

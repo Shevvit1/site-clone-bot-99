@@ -5,6 +5,9 @@ import mattressImage from "@/assets/mattress-cleaning.jpg";
 import beforeAfter1 from "@/assets/before-after-1.jpg";
 import beforeAfter2 from "@/assets/before-after-2.jpg";
 import beforeAfter3 from "@/assets/before-after-3.jpg";
+import beforeAfter4 from "@/assets/before-after-4.png";
+import beforeAfter5 from "@/assets/before-after-5.png";
+import windowImage from "@/assets/window-cleaning.png";
 
 export type ServiceContent = {
   path: string;
@@ -297,4 +300,58 @@ export const SERVICES: ServiceContent[] = [
   },
 ];
 
-export const serviceByPath = (path: string) => SERVICES.find((s) => s.path === path);
+SERVICES.push({
+  path: "/window-cleaning-mullingar",
+  h1: "Window Cleaning in Mullingar",
+  lead: "Long-reach pole window cleaning for homes and businesses — no ladders.",
+  intro: [
+    "Clean windows make the whole house look brighter. We clean windows for homes and businesses in Mullingar and across Westmeath using a long-reach pole system, working safely from the ground.",
+    "With the pole we reach 1st and 2nd floor windows without ladders, so there is no ladder against your walls and nobody climbing up to your bedroom windows.",
+    "Clean Sofa is a family-run business in Mullingar. Send us a photo of the front and back of the house on WhatsApp and we will give you a clear price.",
+  ],
+  image: windowImage,
+  imageAlt: "Long-reach pole window cleaning on a house in Mullingar",
+  pricingTitle: "Window cleaning prices",
+  pricing: [
+    { label: "Homes — ground, 1st and 2nd floor", price: "Free quote" },
+    { label: "Businesses and offices", price: "Free quote" },
+  ],
+  pricingNotes: [
+    "The price depends on the number and size of the windows and how high they are.",
+    "Send a photo of the house on WhatsApp and we will reply with a clear price.",
+  ],
+  includesTitle: "What we clean",
+  includes: [
+    "Ground floor windows",
+    "1st and 2nd floor windows — from the ground, no ladders",
+    "Homes and businesses",
+  ],
+  gallery: [
+    { src: beforeAfter4, alt: "Window cleaning with a long-reach pole in Mullingar" },
+    { src: beforeAfter5, alt: "Window cleaning results on a house in Mullingar" },
+  ],
+  faqs: [
+    {
+      q: "How much does window cleaning cost?",
+      a: "It depends on the number and size of the windows and the height of the house. Send us a photo on WhatsApp and we will give you a free quote.",
+    },
+    {
+      q: "Do you use ladders?",
+      a: "No. We use a long-reach pole and work from the ground, which lets us reach 1st and 2nd floor windows safely.",
+    },
+    {
+      q: "Do you clean windows for businesses?",
+      a: "Yes. We clean windows for homes, offices and other businesses in Mullingar and Westmeath.",
+    },
+    {
+      q: "Can you clean the windows and the carpets or sofa on the same visit?",
+      a: "Yes. Tell us everything you need and we will give you one price for the visit.",
+    },
+    {
+      q: "How do I pay?",
+      a: "Cash or Revolut, after the job is done and you are happy with the result.",
+    },
+  ],
+});
+
+export const serviceByPath =(path: string) => SERVICES.find((s) => s.path === path);

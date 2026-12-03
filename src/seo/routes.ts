@@ -44,6 +44,12 @@ export const ROUTES: RouteMeta[] = [
     description:
       "Mattress deep cleaning and stain removal at your home in Mullingar and Westmeath. Single €70, double €90, king size €120. Headboards from €30. Free quote on WhatsApp.",
   },
+  {
+    path: "/window-cleaning-mullingar",
+    title: "Window Cleaning Mullingar | Long-Reach Pole, No Ladders | Clean Sofa",
+    description:
+      "Window cleaning for homes and businesses in Mullingar and Westmeath. Long-reach pole from the ground — 1st and 2nd floor windows, no ladders. Free quote on WhatsApp.",
+  },
 ];
 
 export const SITE_URL = "https://cleansofa.ie";
