@@ -83,6 +83,60 @@ export const SERVICES: ServiceContent[] = [
     ],
   },
   {
+    path: "/armchair-cleaning-mullingar",
+    h1: "Armchair Cleaning in Mullingar",
+    lead: "Armchairs, recliners and dining chairs deep cleaned at your home.",
+    intro: [
+      "The armchair is often the most used seat in the house — the arms and headrest get greasy, the seat gets stained and the fabric loses its colour. We deep clean armchairs, recliners, swivel chairs and dining chairs at your home in Mullingar and across Westmeath.",
+      "We use professional hot water extraction with a Santoemma machine and Chemspec upholstery products. Arms, headrest and seat are pre-treated first, then the dirt is rinsed and extracted from the fabric.",
+      "Clean Sofa is a family-run business in Mullingar. Send us a photo of your chair on WhatsApp and we will give you a clear price.",
+    ],
+    image: beforeAfter2,
+    imageAlt: "Armchair before and after deep cleaning in Mullingar",
+    pricingTitle: "Armchair & chair cleaning prices",
+    pricing: [
+      { label: "Armchair", price: "€40" },
+      { label: "Dining chair", price: "€12" },
+      { label: "Sofa + armchair", price: "from €110" },
+    ],
+    pricingNotes: [
+      "Additional €10 per loose cushion.",
+      "Recliners, swivel chairs and larger chairs — send a photo for an exact price.",
+      "Clean a set of dining chairs, or add an armchair to your sofa clean on the same visit.",
+    ],
+    includesTitle: "What we clean",
+    includes: [
+      "Fabric armchairs and accent chairs",
+      "Recliners and swivel chairs",
+      "Dining chairs and kitchen chairs with fabric seats",
+      "Greasy arms and headrests",
+      "Food, drink and pet stains",
+      "Seat cushions",
+    ],
+    faqs: [
+      {
+        q: "How much does armchair cleaning cost?",
+        a: "An armchair is €40 and a dining chair is €12. A sofa plus an armchair starts from €110. Loose cushions are €10 each.",
+      },
+      {
+        q: "Can you clean just one armchair?",
+        a: "Yes. Send us a photo on WhatsApp and we will arrange a visit — or add the chair to a sofa or carpet clean to make the visit better value.",
+      },
+      {
+        q: "Do you clean leather chairs?",
+        a: "Send us a photo of the chair and the material, and we will tell you honestly whether we can help.",
+      },
+      {
+        q: "How long does an armchair take to dry?",
+        a: "It depends on the fabric, the room temperature and ventilation. We will give you an estimate on the day.",
+      },
+      {
+        q: "How do I pay?",
+        a: "Cash or Revolut, after the job is done and you are happy with the result.",
+      },
+    ],
+  },
+  {
     path: "/carpet-stairs-cleaning-mullingar",
     h1: "Carpet & Stairs Cleaning in Mullingar",
     lead: "Deep carpet cleaning for rooms, halls, stairs and landings — done at your home.",

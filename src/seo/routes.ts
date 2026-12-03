@@ -21,6 +21,12 @@ export const ROUTES: RouteMeta[] = [
       "Mobile sofa, couch and upholstery cleaning in Mullingar and Westmeath. We come to your home. 3-seater sofa €80, armchair €40, sofa + armchair from €110. Free quote on WhatsApp.",
   },
   {
+    path: "/armchair-cleaning-mullingar",
+    title: "Armchair Cleaning Mullingar | Recliner & Chair Cleaning | Clean Sofa",
+    description:
+      "Armchair, recliner and dining chair cleaning at your home in Mullingar and Westmeath. Armchair €40, dining chair €12, sofa + armchair from €110. Free quote on WhatsApp.",
+  },
+  {
     path: "/carpet-stairs-cleaning-mullingar",
     title: "Carpet & Stairs Cleaning Mullingar | Clean Sofa",
     description:

@@ -46,6 +46,7 @@ export const REVIEWS = [
 
 export const SERVICE_LINKS = [
   { path: "/sofa-couch-cleaning-mullingar", label: "Sofa & Couch Cleaning" },
+  { path: "/armchair-cleaning-mullingar", label: "Armchair Cleaning" },
   { path: "/carpet-stairs-cleaning-mullingar", label: "Carpet & Stairs Cleaning" },
   { path: "/end-of-tenancy-carpet-cleaning-mullingar", label: "End of Tenancy Carpet Cleaning" },
   { path: "/mattress-cleaning-mullingar", label: "Mattress Cleaning" },
