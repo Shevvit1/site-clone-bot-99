@@ -10,7 +10,7 @@ const services = [
   {
     icon: Sofa,
     title: "Upholstery Cleaning",
-    description: "Professional cleaning for sofas, chairs, and furniture",
+    description: "Professional cleaning for sofas, couches, chairs, and furniture",
   },
   {
     icon: Package,
@@ -47,7 +47,7 @@ export const ServicesSection = () => {
         <div className="text-center mb-6 md:mb-12 space-y-4">
           <h2 className="text-4xl font-bold">Deep Carpet & Rug Cleaning Services</h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Expert Sofa & Upholstery Care in Westmeath | Safe Window Cleaning for 1st & 2nd Floors
+            Expert Sofa, Couch & Upholstery Care in Westmeath | Safe Window Cleaning for 1st & 2nd Floors
           </p>
         </div>
 
