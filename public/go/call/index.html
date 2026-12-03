@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Calling Clean Sofa… | Clean Sofa</title>
+    <!-- Counts this visit as a page view in Vercel Web Analytics (= a Call button click), then opens the dialer. -->
+    <script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <style>
+      body { font-family: system-ui, sans-serif; display: flex; min-height: 100vh; align-items: center; justify-content: center; margin: 0; background: #f6fbf8; color: #1f2937; text-align: center; padding: 16px; }
+      a { color: #16a34a; font-weight: 600; font-size: 1.25rem; }
+    </style>
+  </head>
+  <body>
+    <div>
+      <p>Calling Clean Sofa…</p>
+      <p><a href="tel:+353894791217">+353 89 479 1217</a></p>
+      <p><a href="/" style="font-size:1rem">Back to cleansofa.ie</a></p>
+    </div>
+    <script>
+      (function () {
+        var done = false;
+        function call() {
+          if (done) return;
+          done = true;
+          location.href = "tel:+353894791217";
+          // After the dialer opens, return the visitor to the page they came from.
+          setTimeout(function () { if (history.length > 1) history.back(); }, 2000);
+        }
+        window.addEventListener("load", function () { setTimeout(call, 400); });
+        setTimeout(call, 1500);
+      })();
+    </script>
+  </body>
+</html>

@@ -56,7 +56,7 @@ export const Navigation = () => {
           ))}
           <Button
             className="bg-primary hover:bg-primary/90"
-            onClick={() => window.open('https://wa.me/353894791217', '_blank')}
+            onClick={() => window.open('/go/whatsapp', '_blank')}
           >
             <MessageCircle className="w-4 h-4 mr-2" />
             WhatsApp Us

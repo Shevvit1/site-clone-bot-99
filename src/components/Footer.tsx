@@ -19,7 +19,7 @@ export const Footer = () => {
               {BUSINESS.street}, {BUSINESS.town}, {BUSINESS.county}, {BUSINESS.eircode}
             </p>
             <p>
-              <a href={BUSINESS.phoneHref} className="hover:text-primary">{BUSINESS.phoneDisplay}</a>
+              <a href={BUSINESS.phoneTracked} rel="nofollow" className="hover:text-primary">{BUSINESS.phoneDisplay}</a>
             </p>
             <p>
               <a href={`mailto:${BUSINESS.email}`} className="hover:text-primary">{BUSINESS.email}</a>

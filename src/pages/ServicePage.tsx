@@ -21,13 +21,13 @@ const STEPS = [
 const CallButtons = () => (
   <div className="flex flex-col sm:flex-row gap-3 justify-center">
     <Button asChild className="bg-[#25D366] hover:bg-[#20BA5A] text-white text-base py-6 px-6">
-      <a href={BUSINESS.whatsapp} target="_blank" rel="noopener noreferrer">
+      <a href={BUSINESS.whatsappTracked} target="_blank" rel="noopener nofollow">
         <MessageCircle className="w-5 h-5 mr-2" />
         Free quote on WhatsApp
       </a>
     </Button>
     <Button asChild variant="outline" className="text-base py-6 px-6">
-      <a href={BUSINESS.phoneHref}>
+      <a href={BUSINESS.phoneTracked} rel="nofollow">
         <Phone className="w-5 h-5 mr-2" />
         Call {BUSINESS.phoneDisplay}
       </a>

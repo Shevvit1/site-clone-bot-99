@@ -7,6 +7,9 @@ export const BUSINESS = {
   phoneDisplay: "+353 89 479 1217",
   phoneHref: "tel:+353894791217",
   whatsapp: "https://wa.me/353894791217",
+  // Tracked links: count clicks as page views in Vercel Web Analytics, then forward (public/go/*).
+  whatsappTracked: "/go/whatsapp",
+  phoneTracked: "/go/call",
   email: "cleansofa.ie@gmail.com",
   website: "https://cleansofa.ie",
   street: "Tig Mhuire, Mary Street",

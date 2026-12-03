@@ -22,7 +22,7 @@ export const ContactSection = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold mb-1">Phone</h3>
-                  <a href="tel:+353894791217" className="text-muted-foreground hover:text-primary transition-colors">
+                  <a href="/go/call" className="text-muted-foreground hover:text-primary transition-colors">
                     +353 89 479 1217
                   </a>
                   <p className="text-sm text-muted-foreground">Every day: 7:00 – 22:30</p>
@@ -56,7 +56,7 @@ export const ContactSection = () => {
             <div className="pt-6">
               <Button 
                 className="bg-primary hover:bg-primary/90 w-full sm:w-auto"
-                onClick={() => window.open('https://wa.me/353894791217', '_blank')}
+                onClick={() => window.open('/go/whatsapp', '_blank')}
               >
                 <MessageCircle className="w-5 h-5 mr-2" />
                 Chat on WhatsApp

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Opening WhatsApp… | Clean Sofa</title>
+    <!-- Counts this visit as a page view in Vercel Web Analytics (= a WhatsApp button click), then forwards. -->
+    <script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <style>
+      body { font-family: system-ui, sans-serif; display: flex; min-height: 100vh; align-items: center; justify-content: center; margin: 0; background: #f6fbf8; color: #1f2937; }
+      a { color: #16a34a; font-weight: 600; }
+    </style>
+  </head>
+  <body>
+    <p>Opening WhatsApp… <a id="go" href="https://wa.me/353894791217">Tap here if nothing happens</a></p>
+    <script>
+      (function () {
+        var text = new URLSearchParams(location.search).get("text");
+        var target = "https://wa.me/353894791217" + (text ? "?text=" + encodeURIComponent(text) : "");
+        document.getElementById("go").href = target;
+        var done = false;
+        function go() { if (!done) { done = true; location.replace(target); } }
+        // Give the analytics script a moment to send the page view, but never wait long.
+        window.addEventListener("load", function () { setTimeout(go, 400); });
+        setTimeout(go, 1500);
+      })();
+    </script>
+  </body>
+</html>

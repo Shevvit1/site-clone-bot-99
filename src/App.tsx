@@ -4,6 +4,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import type { ReactNode } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import { ServicePage } from "./pages/ServicePage";
@@ -38,6 +39,7 @@ const App = () => (
     <BrowserRouter>
       <AppRoutes />
     </BrowserRouter>
+    <Analytics />
   </AppProviders>
 );
 
